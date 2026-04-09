@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Smart Wardrobe Manager</string>
+    <string name="wardrobe">Wardrobe</string>
+    <string name="laundry">Laundry</string>
+    <string name="planner">Planner</string>
+    <string name="add_item">Add Item</string>
+    <string name="save_to_wardrobe">Save to Wardrobe</string>
+    <string name="my_wardrobe">My Wardrobe</string>
+    <string name="laundry_hub">Laundry Hub</string>
+    <string name="outfit_planner">Outfit Planner</string>
+    <string name="smart_suggestion">Smart Suggestion</string>
+    <string name="save_outfit">Save Outfit</string>
+    <string name="mark_as_dirty">Mark as Dirty</string>
+    <string name="all_clothes_clean">All clothes are clean! ✨</string>
+    <string name="wardrobe_ready">Your wardrobe is ready for action.</string>
+</resources>
